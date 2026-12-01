@@ -1,0 +1,11 @@
+{
+	"deployment": {
+		"name": "MaxDiscount",
+		"stack": "python_3_12",
+		"type": "advancedio",
+		"env_variables": {}
+	},
+	"execution": {
+		"main": "app.py"
+	}
+}

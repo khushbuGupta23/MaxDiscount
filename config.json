@@ -1,0 +1,21 @@
+{
+  "zoho": {
+    "auth": {
+      "client_id": "1000.B6XZSJR9YUFJS0O8U7P13J45D2N1ZX",
+      "client_secret": "95b23c7f7b3ca0ede45ae7c9b7330de8b2a2366127",
+      "refresh_token": "1000.038f3bb90c17a79572d2ebc0cb1a30c5.b1b8937b47b240d28efa109df747b19b",
+      "accounts_server": "https://accounts.zoho.in"
+    },
+    "analytics": {
+      "org_id": "60070833559",
+      "workspace_id": "536431000000005001",
+      "inventory_view_id": "536431000000128003"
+    },
+    "creator": {
+      "account_owner_name": "sarthak.shrm350",
+      "app_link_name": "us-polo",
+      "offers_report_link_name": "Offer_Report",
+      "target_form_or_report_link_name": "All_Us_Polo_Recommendations"
+    }
+  }
+}
